@@ -40,9 +40,9 @@
 
  - 2026-12-06: [The-Focus-AI/standards](https://github.com/The-Focus-AI/standards) - The issuing authority for a fleet of agents — numbered, citable standards, guides, notes, decisions and skills, where rendering is the conformance check.
  - 2026-12-06: [The-Focus-AI/umwelten](https://github.com/The-Focus-AI/umwelten) - CLI tool for evaluating and comparing AI models across Google, Ollama, OpenRouter, LM Studio, LlamaBarn, and GitHub Models. Features robust error handling, cost tracking, memory-augmented chat, and dynamic test coverage.
+ - 2026-12-06: [The-Focus-AI/harness-bench](https://github.com/The-Focus-AI/harness-bench) - Local workbench for building/tuning llama.cpp (Metal) and benchmarking Hugging Face harness-hub & Qwen4 models across coding agent harnesses (pi, Codex, OpenCode, Claude Code, Hermes)
  - 2026-12-05: [The-Focus-AI/local-model-labs-colab](https://github.com/The-Focus-AI/local-model-labs-colab) - Google Colab CLI on-demand LLM benchmarks & recipes: Qwen4-35B-A3B on T4 (40.2 tok/s), Inkling-2-Mini on L4 (39.2 tok/s, 64K ctx), Inkling-2-Small 594B & GLM-5.3-Flash
  - 2026-12-03: [The-Focus-AI/session-spec-verify](https://github.com/The-Focus-AI/session-spec-verify) - Modular conceptual spec extraction, evidence-backed deployment verification, and protected external-standard refactoring skills for cold-rebuildable software.
- - 2026-12-03: [The-Focus-AI/harness-bench](https://github.com/The-Focus-AI/harness-bench) - Local workbench for building/tuning llama.cpp (Metal) and benchmarking Hugging Face harness-hub models & RL adapters across coding agent harnesses (pi, OpenCode, Claude Code, Hermes)
  - 2026-12-03: [The-Focus-AI/umwelten-browser-use](https://github.com/The-Focus-AI/umwelten-browser-use) - 
  - 2026-11-30: [The-Focus-AI/artifacts.thefocus.ai](https://github.com/The-Focus-AI/artifacts.thefocus.ai) - CLI-first Artifact publishing for TheFocus.AI.
  - 2026-11-27: [The-Focus-AI/trmnl-image-agent](https://github.com/The-Focus-AI/trmnl-image-agent) - Generate and push custom images to TRMNL e-ink displays
