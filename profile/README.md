@@ -4,6 +4,7 @@
 
 ## Latest from labs.thefocus.ai
 
+ - 2026-12-09: [The New Software Primitives](https://labs.thefocus.ai/newsletter/new-software-primitives/)
  - 2026-11-22: [Gemini feels different](https://labs.thefocus.ai/newsletter/gemini-feels-different/)
  - 2026-11-21: [Why Gemini 4 Feels Different From Claude and GPT](https://labs.thefocus.ai/reports/why-gemini-feels-different/)
  - 2026-11-18: [Adapting Qwen 3.8 27B to the π Coding Harness on Apple Silicon](https://labs.thefocus.ai/lab/qwen-3-8-pi-harness/)
@@ -14,7 +15,6 @@
  - 2026-11-02: [New productive forces. New organizations?](https://labs.thefocus.ai/reports/new-quality-productive-forces/)
  - 2026-09-20: [Jev: Judging, Not Calling Tools](https://labs.thefocus.ai/reports/jev-typed-judgments/)
  - 2026-09-03: [Never Touch the Laptop: Running a Whole Project from Your Phone](https://labs.thefocus.ai/reports/phone-first-cloud-agents/)
- - 2026-08-17: [whichllm: pick a local model that is actually fast](https://labs.thefocus.ai/dispatch/whichllm-speed-fast/)
 
 ## Our Claude Skills
 
