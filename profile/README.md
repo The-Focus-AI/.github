@@ -4,6 +4,7 @@
 
 ## Latest from labs.thefocus.ai
 
+ - 2026-12-14: [Do Vision Models Agree on Calories?](https://labs.thefocus.ai/reports/food-calorie-vision-eval/)
  - 2026-12-09: [The New Software Primitives](https://labs.thefocus.ai/newsletter/new-software-primitives/)
  - 2026-11-22: [Gemini feels different](https://labs.thefocus.ai/newsletter/gemini-feels-different/)
  - 2026-11-21: [Why Gemini 4 Feels Different From Claude and GPT](https://labs.thefocus.ai/reports/why-gemini-feels-different/)
@@ -14,7 +15,6 @@
  - 2026-11-11: [How AI in November 2026](https://labs.thefocus.ai/dispatch/how-ai-november-2026/)
  - 2026-11-02: [New productive forces. New organizations?](https://labs.thefocus.ai/reports/new-quality-productive-forces/)
  - 2026-09-20: [Jev: Judging, Not Calling Tools](https://labs.thefocus.ai/reports/jev-typed-judgments/)
- - 2026-09-03: [Never Touch the Laptop: Running a Whole Project from Your Phone](https://labs.thefocus.ai/reports/phone-first-cloud-agents/)
 
 ## Our Claude Skills
 
