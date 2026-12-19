@@ -49,9 +49,5 @@
  - 2026-11-27: [The-Focus-AI/trmnl-image-agent](https://github.com/The-Focus-AI/trmnl-image-agent) - Generate and push custom images to TRMNL e-ink displays
  - 2026-11-26: [The-Focus-AI/blender-director](https://github.com/The-Focus-AI/blender-director) - Blender 5.3 director studio, parameterized physics/behavior modules, camera beat sequencer, and study-inspector agent skills (TheFocus.AI)
  - 2026-11-22: [The-Focus-AI/2026-11-ai-engineer-code-summit](https://github.com/The-Focus-AI/2026-11-ai-engineer-code-summit) - A live field guide to AI Engineer Code Summit 2026 (SF, Nov 10–12): schedule, recorded talks with Qwen transcripts, notes, stories, themes and speakers, kept current by an OpenProse pipeline.
- - 2026-11-18: [The-Focus-AI/qwen-3.8-pi-adapted](https://github.com/The-Focus-AI/qwen-3.8-pi-adapted) - Serve Qwen3.8-27B with the Pi-adapted LoRA via llama.cpp, talk to it with project-local π, and bench with the inference-optimisation skill.
- - 2026-11-18: [The-Focus-AI/2026-10-ai-engineer-nyc](https://github.com/The-Focus-AI/2026-10-ai-engineer-nyc) - Public archive of AI Engineer New York 2026 (Oct 12–14) by TheFocus.AI: 8 themes, 31 talk stories, stage slides & 176 verbatim claims — https://the-focus-ai.github.io/2026-10-ai-engineer-nyc/
- - 2026-11-18: [The-Focus-AI/conference-reporter](https://github.com/The-Focus-AI/conference-reporter) - Template for an agent-run conference notebook: notes, Voice Memos recordings (local Qwen3-ASR), photos and the schedule become evidence-backed talk stories, theme syntheses and a static site, driven by OpenProse contracts with signed receipts.
- - 2026-11-18: [The-Focus-AI/2025-11-ai-engineer-code-summit](https://github.com/The-Focus-AI/2025-11-ai-engineer-code-summit) - Notes, slides, and analysis from the AI Engineering Code Summit (November 20, 2025)
 
 ![example workflow](https://github.com/The-Focus-AI/.github/actions/workflows/build.yml/badge.svg)
