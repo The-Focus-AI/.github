@@ -47,6 +47,5 @@
  - 2026-12-05: [The-Focus-AI/local-model-labs-colab](https://github.com/The-Focus-AI/local-model-labs-colab) - Google Colab CLI on-demand LLM benchmarks & recipes: Qwen4-35B-A3B on T4 (40.2 tok/s), Inkling-2-Mini on L4 (39.2 tok/s, 64K ctx), Inkling-2-Small 594B & GLM-5.3-Flash
  - 2026-12-03: [The-Focus-AI/session-spec-verify](https://github.com/The-Focus-AI/session-spec-verify) - Modular conceptual spec extraction, evidence-backed deployment verification, and protected external-standard refactoring skills for cold-rebuildable software.
  - 2026-12-03: [The-Focus-AI/umwelten-browser-use](https://github.com/The-Focus-AI/umwelten-browser-use) - 
- - 2026-11-26: [The-Focus-AI/blender-director](https://github.com/The-Focus-AI/blender-director) - Blender 5.3 director studio, parameterized physics/behavior modules, camera beat sequencer, and study-inspector agent skills (TheFocus.AI)
 
 ![example workflow](https://github.com/The-Focus-AI/.github/actions/workflows/build.yml/badge.svg)
